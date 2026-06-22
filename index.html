@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Slow 재테크 | 천천히, 하지만 확실하게</title>
+    <style>
+        :root {
+            --primary-color: #4A5D23; /* 차분한 올리브 그린 */
+            --bg-color: #F9F8F6;
+            --text-color: #333333;
+            --card-bg: #FFFFFF;
+        }
+
+        body {
+            font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, Roboto, 'Helvetica Neue', 'Segoe UI', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            text-align: center;
+            padding: 80px 20px 40px;
+            background-color: var(--card-bg);
+            border-bottom: 1px solid #EAEAEA;
+        }
+
+        header h1 {
+            color: var(--primary-color);
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            color: #666;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            border-radius: 16px;
+            padding: 30px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            text-decoration: none;
+            color: inherit;
+            display: flex;
+            flex-direction: column;
+            border: 1px solid #EAEAEA;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+            border-color: var(--primary-color);
+        }
+
+        .card-tag {
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .card h2 {
+            font-size: 1.4rem;
+            margin: 0 0 15px 0;
+        }
+
+        .card p {
+            font-size: 1rem;
+            color: #555;
+            flex-grow: 1;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 20px;
+            background-color: var(--primary-color);
+            color: white;
+            text-align: center;
+            border-radius: 8px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: background-color 0.2s ease;
+        }
+
+        .card:hover .btn {
+            background-color: #3b4a1c;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: #888;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Slow 재테크</h1>
+        <p>일확천금보다 가치 있는 나만의 파이프라인.<br>천천히, 하지만 확실하게 전문성을 수익으로 연결합니다.</p>
+    </header>
+
+    <div class="container">
+        <div class="grid">
+            
+            <!-- 숨고 카드 -->
+            <a href="https://soomgo.com/profile" target="_blank" class="card">
+                <span class="card-tag">Service Pipeline</span>
+                <h2>숨고 프로필</h2>
+                <p>제가 가진 기술과 노하우로 직접적인 문제 해결을 돕습니다. 1:1 맞춤형 서비스를 통해 가치를 제공하고 즉각적인 수익을 창출하는 첫 번째 파이프라인입니다.</p>
+                <div class="btn">서비스 요청하기</div>
+            </a>
+
+            <!-- 크몽 카드 -->
+            <a href="https://kmong.com/my-gigs" target="_blank" class="card">
+                <span class="card-tag">Knowledge Pipeline</span>
+                <h2>크몽 서비스</h2>
+                <p>저의 경험과 지식을 상품화하여 판매합니다. 시간을 레버리지하여 잠자는 동안에도 가치가 거래되는 지식 창업의 공간입니다.</p>
+                <div class="btn">지식 상품 둘러보기</div>
+            </a>
+
+            <!-- 네이버 블로그 카드 -->
+            <a href="https://blog.naver.com/thelostkid" target="_blank" class="card">
+                <span class="card-tag">Branding Pipeline</span>
+                <h2>네이버 블로그</h2>
+                <p>재테크 기록과 인사이트를 꾸준히 공유합니다. 애드포스트 수익뿐만 아니라 저만의 퍼스널 브랜딩을 쌓아가는 가장 든든한 베이스캠프입니다.</p>
+                <div class="btn">블로그 방문하기</div>
+            </a>
+
+            <!-- 소모임 카드 -->
+            <a href="https://www.somoim.co.kr/6e7819f9-966e-45da-80cf-e8318f3fe9db1" target="_blank" class="card">
+                <span class="card-tag">Community Pipeline</span>
+                <h2>소모임 커뮤니티</h2>
+                <p>혼자 가면 빨리 가지만, 함께 가면 멀리 갑니다. 건강한 재테크 인사이트를 나누고 서로의 성장을 응원하는 커뮤니티에 참여해 보세요.</p>
+                <div class="btn">함께 성장하기</div>
+            </a>
+
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Slow 재테크. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
